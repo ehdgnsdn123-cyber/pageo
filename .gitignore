@@ -1,0 +1,17 @@
+# 환경변수 (절대 커밋 금지)
+.env
+.env.local
+.env.*.local
+
+# 스크린샷 결과물
+*.png
+*.jpg
+!brand_logo/**
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
