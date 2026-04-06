@@ -3,9 +3,8 @@
 .env.local
 .env.*.local
 
-# 스크린샷 결과물
-*.png
-*.jpg
+# 이미지 폴더는 허용
+!images/**
 !brand_logo/**
 
 # Node
